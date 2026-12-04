@@ -27,7 +27,7 @@ def main():
         user_input = 
         make_prediction = model.predict([[Gender_Numeric, Age, EDUC, SES, nWBV, MMSE_Bins_Numeric, eTIV]])
         output = make_prediction[0]
-        st.success ('The patient id good candidate for having alzheimers if the score is 1 as he/she may have or is likely to eventually have dementia.   Your score is {R}.format(output))
+        st.success (f'The patient id good candidate for having alzheimers if the score is 1 as he/she may have or is likely to eventually have dementia.   Your score is {output}'.format(output))
 
 if __name__ == '__main__':
     main()
