@@ -11,18 +11,18 @@ def pred_output(user_input):
     return ypred[0]
 
 def main(): 
-    st.title('Iris Classification')
-    st.text('Developed by - www.rubangino.in')
+    st.title('Dementia Propensity Predictor')
 
     st.divider()
 
     # Input Variables
-    sepalLength = st.text_input('Enter the Sepal Length (Cm)')
-    sepalWidth = st.text_input('Enter the Sepal Width in (Cm)')
-    petalLength = st.text_input('Enter the Petal Length in (Cm)')
-    petalWidth = st.text_input('Enter the Petal Width in (Cm)')
+    gender = st.text_input('Enter the Gender (male-1 or female-0)')
+    education = st.text_input('Enter the years of Education from 6 to 23')
+    brain_size = st.text_input('Enter the Brain Size (nWBV) from 0.644 to 0.837')
+    social_economical_status = st.text_input('Enter the Social Economical Status in (Cm) where 1 is the lowest and 5 is the highest')
+    cognitive_score = st.text_input('Enter the Cognitive Score (MMSE_Bin) as follows: super ager-0, normal-1, mild-2, severe-3, very severe-4, where 0 is the best and 4 is the worst)
 
-    if sepalLength.isalpha() or sepalWidth.isalpha() or petalLength.isalpha() or petalWidth.isalpha():
+    if gender.isalpha() or education.isalpha() or  brain_size.isalpha() or social_economical_status.isalpha() or cognitive_score.isalpha():
         st.error("Input must be a Numeric!", icon='🚨')
         st.error("It seems some given input was not a Numeric Value!!", icon='🤔')
 
