@@ -24,10 +24,10 @@ def main():
 
     # Button to predict
     if st.button('Predict whether Dementia-1 or Nondementia-0'):
-        user_input = [Gender_Numeric, Age, EDUC, SES, nWBV, MMSE_Bins_Numeric, eTIV]
-        make_prediction = pred_output(user_input)
-        st.success(make_prediction)
-    
+        user_input = 
+        make_prediction = model.predict([[Gender_Numeric, Age, EDUC, SES, nWBV, MMSE_Bins_Numeric, eTIV]])
+        output = make_prediction[0]
+        st.success ('Your a good candidate for having altzeimers if your score is 1.   Your score is {}.format(output))
 if __name__ == '__main__':
     main()
 
