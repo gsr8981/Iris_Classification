@@ -8,6 +8,7 @@ from sklearn.metrics import classification_report, confusion_matrix, accuracy_sc
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 
+df = pd.read_csv('alzheimer.csv')
 
 # Set nonnumerical columns to numeric if needed
 df.loc[:, 'Gender_Numeric'] = df['Gender'].map({'M': 1, 'F': 0})
