@@ -13,7 +13,7 @@ def main():
     st.divider()
 
     # Button to predict
-        if st.button('Predict whether Dementia-1 or Nondementia-0'):
+    if st.button('Predict whether Dementia-1 or Nondementia-0'):
         try:
             values = [float(v) for v in raw]
         except ValueError:
