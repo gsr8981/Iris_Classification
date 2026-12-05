@@ -37,6 +37,7 @@ def main():
         output = int(model.predict(user_input)[0])
         st.success('The patient is a good candidate for having alzheimers if the score is 1, as he/she may have '
                    f'or is likely to eventually have dementia. Your score is {output}.')
+            
 if __name__ == '__main__':
     main()
 
