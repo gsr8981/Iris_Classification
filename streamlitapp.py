@@ -12,16 +12,6 @@ def main():
 
     st.divider()
 
-    # Input Variables
-    Gender_Numeric = st.text_input('Enter the Gender (male-1 or female-0)')
-    Age = st.text_input('Enter the Age (years)')
-    EDUC = st.text_input('Enter the years of Education from 6 to 23')
-    SES = st.text_input('Enter the Social Economical Status in (Cm) where 1 is the lowest and 5 is the highest')
-    nWBV = st.text_input('Enter the Brain Tissue vs Skull Volume (nWBV) from 0.644 to 0.837, which reprensents the fraction of intracranial volume that is brain tissue')
-    MMSE_Bins_Numeric = st.text_input('Enter the Cognitive Score (MMSE_Bin) as follows: super ager-0, normal-1, mild-2, severe-3, very severe-4, where 0 is the best and 4 is the worst')
-    eTIV = st.text_input('Enter the eTIV Score from 1106 to 2205 (cm^3), which is the estimated total intracranial volume')
-    raw = [Gender_Numeric, Age, EDUC, SES, nWBV, MMSE_Bins_Numeric, eTIV]
-
     # Button to predict
         if st.button('Predict whether Dementia-1 or Nondementia-0'):
         try:
@@ -40,4 +30,5 @@ def main():
             
 if __name__ == '__main__':
     main()
+
 
